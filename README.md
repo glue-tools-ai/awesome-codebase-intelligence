@@ -24,6 +24,7 @@ Tools that parse, index, and make codebases queryable.
 
 - [Glue](https://getglueapp.com) - AI codebase intelligence platform. Indexes repos with 6 parallel agents, surfaces feature boundaries, tribal knowledge, and dependency graphs through natural language.
 - [Sourcegraph](https://sourcegraph.com) - Universal code search and navigation across repositories with AI assistant Cody.
+- [ClickHouse Loom](https://github.com/ClickHouse/loom) - Context plane for coding agents: shared self-hosted code index (SCIP + tree-sitter call graph) linked with team memory and docs on ClickHouse (Apache-2.0, also available via `clickhouse-loom-lite`).
 - [CodeScene](https://codescene.io) - Behavioral code analysis that identifies complexity hotspots and predicts delivery risk from version control data.
 - [SonarQube](https://www.sonarsource.com/products/sonarqube/) - Static analysis platform for code quality, security vulnerabilities, and technical debt quantification.
 - [CodeQL](https://codeql.github.com) - Semantic code analysis engine by GitHub for finding security vulnerabilities through database-like queries.
